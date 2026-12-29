@@ -1,5 +1,7 @@
 RackNerd 目前只有一个公开优惠码 `15OFFDEDI`，而且只对独立服务器生效，终身 85 折、续费也打折。VPS 没有优惠码，折扣直接做进了特价套餐的价格里：1GB 内存年付 $21.99 起，官方标注续费同价。网上搜到的大量 “RackNerd 30% off 优惠码” 多数是往年活动留下的，不必逐个试。
 
+<img width="3332" height="1317" alt="image" src="https://github.com/user-attachments/assets/360eac50-bf83-478b-8cc8-a8d7a8a14f22" />
+
 > **选购速览**：想买 VPS，直接下特价页（Specials）的年付套餐，1GB 年付 $21.99、2GB 年付 $35.99，续费不涨价，适合学 Linux、搭博客、跑 Docker 的人。独服用户才需要填 `15OFFDEDI`。
 > 👉 [查看 RackNerd 特价 VPS 当前套餐与价格](https://my.racknerd.com/aff.php?aff=17013)
 
